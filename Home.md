@@ -54,17 +54,17 @@ Contendrá las prácticas guiadas del curso a medida que se incorporen a la wiki
 
 #### 00. Visión general del curso
 
-- [Visión general del curso](00.0.-Visión-general-del-curso)
-- [Mapa del curso](00.1.-Mapa-del-curso)
-- [Resumen de los módulos](00.2.-Resumen-de-los-módulos)
+- [Visión general del curso](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/00.%20Visi%C3%B3n%20general%20del%20curso/00.0.%20Visi%C3%B3n%20general%20del%20curso.md)
+- [Mapa del curso](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/00.%20Visi%C3%B3n%20general%20del%20curso/00.1.%20Mapa%20del%20curso.md)
+- [Resumen de los módulos](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/00.%20Visi%C3%B3n%20general%20del%20curso/00.2.%20Resumen%20de%20los%20m%C3%B3dulos.md)
 #### 01. Introducción a Amazon Web Services
 
-- [Objetivos](01.0.-Objetivos)
-- [¿Qué es la computación en la nube?](01.1.-¿Qué-es-la-computación-en-nube?)
-- [Infraestructura global de AWS](01.2.-Infraestructura-global-de-AWS)
-- [Gestión de los servicios de AWS](01.3.-Gestión-de-los-servicios-de-AWS)
-- [Modelo de responsabilidad compartida de AWS](01.4.-Modelo-de-responsabilidad-compartida-de-AWS)
-- [AWS Identity and Access Management (IAM)](01.5.-AWS-Identity-and-Access-Management-(IAM))
+- [Objetivos](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.0.%20Objetivos.md)
+- [¿Qué es la computación en la nube?](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.1.%20%C2%BFQu%C3%A9%20es%20la%20computaci%C3%B3n%20en%20nube%3F.md)
+- [Infraestructura global de AWS](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.2.%20Infraestructura%20global%20de%20AWS.md)
+- [Gestión de los servicios de AWS](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.3.%20Gesti%C3%B3n%20de%20los%20servicios%20de%20AWS.md)
+- [Modelo de responsabilidad compartida de AWS](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.4.%20Modelo%20de%20responsabilidad%20compartida%20de%20AWS.md)
+- [AWS Identity and Access Management (IAM)](01.%20%F0%9F%8E%93%20Gu%C3%ADa%20del%20estudiante/01.%20Introducci%C3%B3n%20a%20Amazon%20Web%20Services/01.5.%20AWS%20Identity%20and%20Access%20Management%20%28IAM%29.md)
 
 #### 02. Servicios de computación en nube *(Pendiente de subir)*
 
