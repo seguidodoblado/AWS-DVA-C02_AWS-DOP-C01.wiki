@@ -26,16 +26,16 @@ El material está pensado como apoyo para:
 ├── Home.md
 └── 01. 🎓 Guía del estudiante/
     ├── 00. Visión general del curso/
-    │   ├── 00. Visión general del curso.md
-    │   ├── 01. Mapa del curso.md
-    │   └── 02. Resumen de los módulos.md
+    │   ├── 00.0. Visión general del curso.md
+    │   ├── 00.1. Mapa del curso.md
+    │   └── 00.2. Resumen de los módulos.md
     └── 01. Introducción a Amazon Web Services/
-        ├── 00. Objetivos.md
-        ├── 01. ¿Qué es la computación en nube?.md
-        ├── 02. Infraestructura global de AWS.md
-        ├── 03. Gestión de los servicios de AWS.md
-        ├── 04. Modelo de responsabilidad compartida de AWS.md
-        └── 05. AWS Identity and Access Management (IAM).md
+        ├── 01.0. Objetivos.md
+        ├── 01.1. ¿Qué es la computación en nube?.md
+        ├── 01.2. Infraestructura global de AWS.md
+        ├── 01.3. Gestión de los servicios de AWS.md
+        ├── 01.4. Modelo de responsabilidad compartida de AWS.md
+        └── 01.5. AWS Identity and Access Management (IAM).md
 ```
 
 ### Guía del estudiante
@@ -54,17 +54,17 @@ Contendrá las prácticas guiadas del curso a medida que se incorporen a la wiki
 
 #### 00. Visión general del curso
 
-- [Visión general del curso](00.-Visión-general-del-curso)
-- [Mapa del curso](01.-Mapa-del-curso)
-- [Resumen de los módulos](02.-Resumen-de-los-módulos)
+- [Visión general del curso](00.0.-Visión-general-del-curso)
+- [Mapa del curso](00.1.-Mapa-del-curso)
+- [Resumen de los módulos](00.2.-Resumen-de-los-módulos)
 #### 01. Introducción a Amazon Web Services
 
-- [Objetivos](00.-Objetivos)
-- [¿Qué es la computación en la nube?](01.-¿Qué-es-la-computación-en-nube?)
-- [Infraestructura global de AWS](02.-Infraestructura-global-de-AWS)
-- [Gestión de los servicios de AWS](03.-Gestión-de-los-servicios-de-AWS)
-- [Modelo de responsabilidad compartida de AWS](04.-Modelo-de-responsabilidad-compartida-de-AWS)
-- [AWS Identity and Access Management (IAM)](05.-AWS-Identity-and-Access-Management-\(IAM\))
+- [Objetivos](01.0.-Objetivos)
+- [¿Qué es la computación en la nube?](01.1.-¿Qué-es-la-computación-en-nube?)
+- [Infraestructura global de AWS](01.2.-Infraestructura-global-de-AWS)
+- [Gestión de los servicios de AWS](01.3.-Gestión-de-los-servicios-de-AWS)
+- [Modelo de responsabilidad compartida de AWS](01.4.-Modelo-de-responsabilidad-compartida-de-AWS)
+- [AWS Identity and Access Management (IAM)](01.5.-AWS-Identity-and-Access-Management-(IAM))
 
 #### 02. Servicios de computación en nube *(Pendiente de subir)*
 
