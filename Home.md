@@ -171,7 +171,3 @@ Este repositorio es material de estudio independiente y no oficial. AWS, Amazon 
 Para información oficial y actualizada, consulta siempre la [documentación de AWS](https://docs.aws.amazon.com/).
 
 ---
-
-## Licencia
-
-Consulta el archivo [LICENSE](LICENSE) para más información.
