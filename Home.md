@@ -25,10 +25,17 @@ El material está pensado como apoyo para:
 .
 ├── Home.md
 └── 01. 🎓 Guía del estudiante/
-    └── 00. Visión general del curso/
-        ├── 00. Visión general del curso.md
-        ├── 01. Mapa del curso.md
-        └── 02. Resumen de los módulos.md
+    ├── 00. Visión general del curso/
+    │   ├── 00. Visión general del curso.md
+    │   ├── 01. Mapa del curso.md
+    │   └── 02. Resumen de los módulos.md
+    └── 01. Introducción a Amazon Web Services/
+        ├── 00. Objetivos.md
+        ├── 01. ¿Qué es la computación en nube?.md
+        ├── 02. Infraestructura global de AWS.md
+        ├── 03. Gestión de los servicios de AWS.md
+        ├── 04. Modelo de responsabilidad compartida de AWS.md
+        └── 05. AWS Identity and Access Management (IAM).md
 ```
 
 ### Guía del estudiante
@@ -50,15 +57,14 @@ Contendrá las prácticas guiadas del curso a medida que se incorporen a la wiki
 - [Visión general del curso](00.-Visión-general-del-curso)
 - [Mapa del curso](01.-Mapa-del-curso)
 - [Resumen de los módulos](02.-Resumen-de-los-módulos)
+#### 01. Introducción a Amazon Web Services
 
-#### 01. Introducción a Amazon Web Services *(Pendiente de subir)*
-
-- Objetivos
-- ¿Qué es la computación en la nube?
-- Infraestructura global de AWS
-- Gestión de los servicios de AWS
-- Modelo de responsabilidad compartida de AWS
-- AWS Identity and Access Management (IAM)
+- [Objetivos](00.-Objetivos)
+- [¿Qué es la computación en la nube?](01.-¿Qué-es-la-computación-en-nube?)
+- [Infraestructura global de AWS](02.-Infraestructura-global-de-AWS)
+- [Gestión de los servicios de AWS](03.-Gestión-de-los-servicios-de-AWS)
+- [Modelo de responsabilidad compartida de AWS](04.-Modelo-de-responsabilidad-compartida-de-AWS)
+- [AWS Identity and Access Management (IAM)](05.-AWS-Identity-and-Access-Management-\(IAM\))
 
 #### 02. Servicios de computación en nube *(Pendiente de subir)*
 
@@ -132,7 +138,7 @@ La wiki se encuentra en proceso de actualización y migración de contenidos. Ac
 | Área | Estado en la Wiki |
 | --- | --- |
 | Visión general del curso | Completado |
-| Introducción a Amazon Web Services | Pendiente de subir |
+| Introducción a Amazon Web Services | Completado |
 | Servicios de computación en nube | Pendiente de subir |
 | Servicios de redes de AWS | Pendiente de subir |
 | Servicios de almacenamiento de AWS | Pendiente de subir |
@@ -158,7 +164,7 @@ Se recomienda seguir los módulos en orden conforme se vayan publicando:
 
 ## Próximos pasos
 
-- Subir y enlazar el módulo 01 (Introducción a Amazon Web Services).
+- Subir y enlazar el módulo 02 (Servicios de computación en nube).
 - Continuar subiendo progresivamente el resto de los módulos de la guía del estudiante.
 - Subir los laboratorios prácticos.
 
