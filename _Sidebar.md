@@ -36,3 +36,12 @@
 - [Network Access Control List (NACL)](03.4-Network-Access-Control-List-(NACL))
 - [Security Groups](03.5-Security-Groups)
 - [Seguridad en múltiples capas](03.6-Seguridad-en-múltiples-capas)
+
+## Servicios de almacenamiento de AWS
+
+- [Objetivos](04.0-Objetivos)
+- [Tipos de almacenamiento](04.1-Tipos-de-almacenamiento)
+- [Almacenamiento en bloques](04.2-Almacenamiento-en-bloques)
+- [Almacenamiento de archivos](04.3-Almacenamiento-de-archivos)
+- [Almacenamiento de objetos](04.4-Almacenamiento-de-objetos)
+- [Clases de almacenamiento de Amazon S3](04.5-Clases-de-almacenamiento-de-Amazon-S3)
