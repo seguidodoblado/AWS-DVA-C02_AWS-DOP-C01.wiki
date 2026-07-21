@@ -45,3 +45,14 @@
 - [Almacenamiento de archivos](04.3-Almacenamiento-de-archivos)
 - [Almacenamiento de objetos](04.4-Almacenamiento-de-objetos)
 - [Clases de almacenamiento de Amazon S3](04.5-Clases-de-almacenamiento-de-Amazon-S3)
+
+## Servicios de base de datos de AWS
+
+- [Objetivos](05.0-Objetivos)
+- [Beneficios de las bases de datos en AWS](05.1-Beneficios-de-las-bases-de-datos-en-AWS)
+- [Tipos de bases de datos](05.2-Tipo-de-base-de-datos)
+- [Bases de datos relacionales](05.3-Bases-de-datos-relacionales)
+- [Bases de datos administradas](05.4-Bases-de-datos-administradas)
+- [Amazon Relational Database Service (Amazon RDS)](05.5-Amazon-Relational-Database-Service-(Amazon-RDS))
+- [Amazon DynamoDB](05.6-Amazon-DynamoDB)
+- [Características de Amazon DynamoDB](05.7-Características-de-Amazon-DynamoDB)
