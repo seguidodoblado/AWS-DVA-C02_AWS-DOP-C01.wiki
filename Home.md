@@ -46,7 +46,7 @@ Contiene todos los módulos teóricos del curso, organizados por tema. Cada mód
 - [Modelo de responsabilidad compartida de AWS](01.4-Modelo-de-responsabilidad-compartida)
 - [AWS Identity and Access Management (IAM)](01.5-AWS-Identity-and-Access-Management-(IAM))
 
-#### 02. Servicios de computación en nube
+#### 02. Servicios de computación en la nube
 
 - [Objetivos](02.0-Objetivos)
 - [Computación como servicio en AWS](02.1-Computación-como-servicio-en-AWS)
