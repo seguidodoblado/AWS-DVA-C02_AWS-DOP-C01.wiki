@@ -11,7 +11,7 @@
 ## Introducción a Amazon Web Services
 
 - [Objetivos](01.0-Objetivos)
-- [¿Qué es la computación en la nube](01.1-¿Qué-es-la-computación-en-la-nube?)
+- [¿Qué es la computación en la nube?](01.1-Qué-es-la-computación-en-la-nube)
 - [Infraestructura global de AWS](01.2-Infraestructura-global-de-AWS)
 - [Gestión de los servicios de AWS](01.3-Gestión-de-los-servicios-de-AWS)
 - [Modelo de responsabilidad compartida](01.4-Modelo-de-responsabilidad-compartida)
