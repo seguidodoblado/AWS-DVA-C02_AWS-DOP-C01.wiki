@@ -16,3 +16,13 @@
 - [Gestión de los servicios de AWS](01.3-Gestión-de-los-servicios-de-AWS)
 - [Modelo de responsabilidad compartida](01.4-Modelo-de-responsabilidad-compartida)
 - [AWS Identity and Access Management (IAM)](01.5-AWS-Identity-and-Access-Management-(IAM))
+
+## Servicios de computación en la nube
+
+- [Objetivos](02.0-Objetivos)
+- [Computación como servicio en AWS](02.1-Computación-como-servicio-en-AWS)
+- [Amazon Elastic Compute Cloud (Amazon EC2)](02.2-Amazon-Elastic-Compute-Cloud-(Amazon-EC2))
+- [Ciclo de vida de una instancia Amazon EC2](02.3-Ciclo-de-vida-de-una-instancia-Amazon-EC2)
+- [Familias de instancias de Amazon EC2](02.4-Familias-de-instancias-de-Amazon-EC2)
+- [Servicios de contenedores de AWS](02.5-Servicios-de-contenedores-de-AWS)
+- [Computación sin servidor (Serverless)](02.6-Computación-sin-servidor-(Serverless))
