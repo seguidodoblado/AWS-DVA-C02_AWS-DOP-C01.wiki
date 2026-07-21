@@ -5,8 +5,8 @@
 ## Visión general del curso
 
 - [Visión general del curso](00-0-vision-general)
-- [Mapa del curso](00-1-mapa-del-curso)
-- [Resumen de los módulos](00-2-resumen-de-los-modulos)
+- [Mapa del curso](00-1-mapa)
+- [Resumen de los módulos](00-2-resumen-modulos)
 
 ## Introducción a Amazon Web Services
 
