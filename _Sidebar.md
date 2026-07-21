@@ -56,3 +56,10 @@
 - [Amazon Relational Database Service (Amazon RDS)](05.5-Amazon-Relational-Database-Service-(Amazon-RDS))
 - [Amazon DynamoDB](05.6-Amazon-DynamoDB)
 - [Características de Amazon DynamoDB](05.7-Características-de-Amazon-DynamoDB)
+
+## Monitorización, equilibrio de carga y escalado
+
+- [Objetivos](06.0-Objetivos)
+- [Monitorización](06.1-Monitorización)
+- [Escalado](06.2-Escalado)
+- [Equilibrio de carga](06.3-Equilibrio-de-carga)
