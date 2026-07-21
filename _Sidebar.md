@@ -63,3 +63,8 @@
 - [Monitorización](06.1-Monitorización)
 - [Escalado](06.2-Escalado)
 - [Equilibrio de carga](06.3-Equilibrio-de-carga)
+
+## Resumen del curso
+
+- [Arquitectura de la aplicación Final Employee Directory](07.1-Arquitectura-de-la-aplicación-Final-Employee-Directory)
+- [Arquitectura Serverless Employee Directory](07.2-Arquitectura-Serverless-Employee-Directory)
