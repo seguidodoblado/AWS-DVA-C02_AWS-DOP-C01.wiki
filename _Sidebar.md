@@ -6,4 +6,4 @@
 
 ## AWS Technical Essentials
 
-- [01 - Introducción a Amazon Web Services](01-1introduccion-a-amazon-web-services)
+- [01 - Introducción a Amazon Web Services](01-1-introduccion-a-amazon-web-services)
