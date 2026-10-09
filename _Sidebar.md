@@ -1,9 +1,9 @@
 # Índice
 
-- [Inicio](Home.md)
+- [Inicio](Home)
 
-- [Descripción General del Curso](guia-del-estudiante/00-index.md)
+- [Descripción General del Curso](00-descripcion-general-del-curso)
 
 ## AWS Technical Essentials
 
-- [01 - Introducción a Amazon Web Services](guia-del-estudiante/01-1-aws-technica-essentials-introduccion-a-amazon-web-services.md)
+- [01 - Introducción a Amazon Web Services](01-1-aws-technica-essentials-introduccion-a-amazon-web-services)
