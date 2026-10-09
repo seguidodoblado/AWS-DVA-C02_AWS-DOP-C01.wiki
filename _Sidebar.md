@@ -2,6 +2,7 @@
 
 - [Inicio](Home)
 
-## Módulo 0: Descripción general del curso
+## AWS Technical Essentials
 
-- [Módulo 0: Descripción general del curso](00-descripcion-general-del-curso)
+- [Inicio](guia-del-estudiante/01-aws-technical-essentials/index.md)
+- [01 - Introducción a Amazon Web Services](guia-del-estudiante/01-aws-technical-essentials/modulos/01-introduccion-a-amazon-web-services.md)
