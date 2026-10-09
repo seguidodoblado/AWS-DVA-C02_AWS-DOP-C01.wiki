@@ -6,14 +6,7 @@ Material de estudio en español para preparar las certificaciones **AWS Certifie
 
 Selecciona un curso para acceder a su contenido:
 
-- [AWS Technical Essentials](guia-del-estudiante/01-aws-technical-essentials/index.md)
-- [Developing on AWS](guia-del-estudiante/02-developing-on-aws/index.md)
-- [Advanced Developing on AWS](guia-del-estudiante/03-advanced-developing-on-aws/index.md)
-- [Developing Serverless Solutions on AWS](guia-del-estudiante/04-developing-serverless-solutions-on-aws/index.md)
-- [DevOps Engineering on AWS](guia-del-estudiante/05-devops-engineering-on-aws/index.md)
-- [Running Containers on Amazon EKS](guia-del-estudiante/06-running-containers-on-eks/index.md)
-- [Generative AI on AWS](guia-del-estudiante/07-generative-ai-on-aws/index.md)
-- [Developing Generative AI Applications on AWS](guia-del-estudiante/08-developing-generative-ai-applications-on-aws/index.md)
+- [AWS Technical Essentials](guia-del-estudiante/00-index)
 
 Cada curso organiza su material en módulos e incluye páginas para el glosario y las referencias.
 
