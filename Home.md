@@ -6,7 +6,7 @@ Material de estudio en español para preparar las certificaciones **AWS Certifie
 
 Selecciona un curso para acceder a su contenido:
 
-- [AWS Technical Essentials](00-Descripción-General-del-Curso)
+- [AWS Technical Essentials](00-descripcion-general-del-curso)
 
 Cada curso organiza su material en módulos e incluye páginas para el glosario y las referencias.
 
