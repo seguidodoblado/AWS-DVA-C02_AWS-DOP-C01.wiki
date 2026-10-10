@@ -390,3 +390,174 @@ flowchart TD
 ```
 
 La responsabilidad exacta de cada parte depende del servicio de AWS utilizado. Cuanto más gestionado sea el servicio por AWS, más tareas de infraestructura asumirá AWS y más se centrará el cliente en sus datos, configuraciones y permisos.
+
+---
+
+## AWS Identity and Access Management (IAM)
+
+AWS Identity and Access Management (IAM) es un servicio web que permite gestionar de forma segura el acceso a las cuentas y los recursos de AWS.
+
+Con IAM puedes crear y administrar:
+
+- Usuarios de AWS.
+- Aplicaciones.
+- Servicios conectados.
+- Permisos.
+- Políticas de acceso.
+
+IAM permite controlar quién puede acceder a los recursos de AWS y qué acciones puede realizar sobre ellos.
+
+```mermaid
+flowchart TD
+    A["AWS Identity and Access Management (IAM)"] --> B["Quién puede acceder"]
+    A --> C["Qué puede hacer"]
+    A --> D["A qué recursos puede acceder"]
+
+    B --> E["Usuarios"]
+    B --> F["Aplicaciones"]
+    B --> G["Servicios"]
+
+    C --> H["Permisos"]
+    C --> I["Políticas"]
+```
+
+### Características de IAM
+
+Entre las características principales de IAM se incluyen:
+
+- Control detallado de los permisos.
+- Integración con políticas.
+- Autenticación multifactor (MFA).
+- Uso global dentro de una cuenta de AWS.
+- Disponibilidad sin coste adicional.
+
+IAM permite definir permisos específicos para usuarios, aplicaciones y servicios.
+
+---
+
+### Usuario raíz de AWS
+
+Cuando creas una cuenta de AWS, comienzas con una única identidad de inicio de sesión que tiene acceso completo a todos los servicios y recursos de la cuenta.
+
+Esta identidad se denomina **usuario raíz de AWS**.
+
+El usuario raíz se obtiene iniciando sesión con:
+
+- La dirección de correo electrónico utilizada para crear la cuenta.
+- La contraseña utilizada para crear la cuenta.
+
+#### Credenciales del usuario raíz
+
+Las credenciales asociadas al usuario raíz son:
+
+##### Nombre de usuario y contraseña
+
+Permiten acceder a la AWS Management Console.
+
+##### Claves de acceso
+
+Las claves de acceso están formadas por:
+
+- Un ID de clave de acceso.
+- Una clave de acceso secreta.
+
+Permiten realizar solicitudes programáticas mediante:
+
+- AWS CLI.
+- AWS SDKs.
+- Otras herramientas compatibles.
+
+Al igual que una combinación de nombre de usuario y contraseña, para autenticar solicitudes programáticas se necesitas tanto el ID de la clave de acceso como la clave de acceso secreta.
+
+Las claves de acceso deben protegerse con el mismo nivel de seguridad que una dirección de correo y una contraseña.
+
+```mermaid
+flowchart TD
+    A["Usuario raíz de AWS"] --> B["AWS Management Console"]
+    A --> C["AWS CLI"]
+    A --> D["AWS SDKs"]
+
+    B --> E["Correo electrónico<br/>y contraseña"]
+    C --> F["ID de clave de acceso<br/>y clave secreta"]
+    D --> F
+```
+
+#### Buenas prácticas para el usuario raíz
+
+Para proteger el usuario raíz:
+
+- Utiliza una contraseña segura.
+- Activa la autenticación multifactor (MFA).
+- No compartas nunca la contraseña del usuario raíz.
+- No compartas nunca las claves de acceso asociadas al usuario raíz.
+- Desactiva o elimina las claves de acceso asociadas al usuario raíz.
+- Crea un usuario de IAM para las tareas administrativas y cotidianas.
+- Limita las tareas realizadas con el usuario raíz.
+
+El usuario raíz debe utilizarse únicamente para las tareas que requieren específicamente sus privilegios.
+
+#### Secuencia recomendada
+
+1. Crea una cuenta de AWS con una contraseña segura.
+2. Esto establece la identidad del usuario raíz.
+3. Crea tu primer usuario de IAM.
+4. Concédele permisos para crear otros usuarios.
+5. Utiliza el usuario de IAM para las tareas administrativas y cotidianas.
+6. Reserva el usuario raíz para las tareas que lo requieran.
+
+---
+
+### Autenticación multifactor
+
+Iniciar sesión en una cuenta de AWS utilizando únicamente un nombre de usuario y una contraseña se considera autenticación de un solo factor.
+
+La autenticación de un solo factor es el método más sencillo y habitual, pero la cuenta continúa estando en riesgo si alguien descubre la contraseña.
+
+Por ejemplo, un atacante podría obtenerla mediante:
+
+- Ingeniería social.
+- Bots.
+- Scripts.
+- Otros métodos de ataque.
+
+Si un atacante consigue la contraseña, podría:
+
+- Acceder a la cuenta.
+- Eliminar datos importantes.
+- Crear recursos costosos.
+- Ejecutar operaciones de minería de criptomonedas.
+- Generar cargos económicos para el propietarios de la cuenta.
+
+#### MFA
+
+La autenticación multifactor, o Multi-Factor Authentication (MFA), añade una capa adicional de seguridad.
+
+Con MFA, aunque alguien conozca el nombre de usuario y la contraseña, no podrá acceder a la cuenta sin introducir también un código generado por dispositivo MFA virtual o físico.
+
+```mermaid
+flowchart LR
+    A["Nombre de usuario<br/>o ID de cuenta"] --> C["Autenticación"]
+    B["Contraseña"] --> C
+    D["Código MFA"] --> C
+    C --> E["Acceso a AWS"]
+```
+
+AWS recomienda activar MFA inmediatamente después de crear una cuenta de AWS.
+
+---
+
+### Usuarios de IAM
+
+Un usuario de IAM es una identidad que representa a una persona o una aplicación que interactúa con servicios y recursos de AWS.
+
+Un usuarios de IAM puede tener permisos específicos para realizar determinadas acciones sobre determinados recursos.
+
+```mermaid
+flowchart TD
+    A["Usuario de IAM"] --> B["Persona"]
+    A --> C["Aplicación"]
+    A --> D["Interacción con servicios y recursos AWS"]
+    A --> E["Permisos asignados"]
+```
+
+Como buena práctica, se recomienda exigir autenticación multifactor (MFA) para los usuarios de IAM.
