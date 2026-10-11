@@ -4,5 +4,5 @@
 
 ## AWS Technical Essentials
 
-- [00 - Inicio](01-0-inicio)
-- [01 - Introducción a Amazon Web Services](01-1-introduccion-a-amazon-web-services)
+- [00 - Inicio](01-0-student-inicio)
+- [01 - Introducción a Amazon Web Services](01-1-student-introduccion-a-amazon-web-services)

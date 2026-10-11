@@ -15,7 +15,7 @@ La guía reúne los cursos teóricos organizados para consultar sus módulos, t�
 
 Selecciona un curso para acceder a su contenido:
 
-- [AWS Technical Essentials](01-0-inicio)
+- [AWS Technical Essentials](01-0-student-inicio)
 
 Cada curso organiza su material en módulos e incluye páginas para el glosario y las referencias.
 
