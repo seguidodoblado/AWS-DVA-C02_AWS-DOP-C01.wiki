@@ -1,36 +1,52 @@
-# AWS DVA-C02 / AWS DOP-C01
+# Documentación Técnica del Proyecto
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
-  <img src="assets/AWS%20DVA-C02.webp" alt="Logotipo de AWS DVA-C02" width="128">
-  <img src="assets/AWS%20DOP-C01.png" alt="Logotipo de AWS DOP-C01" width="128">
+  <img src="assets/AWS%20DVA-C02.webp" alt="Logotipo de AWS DVA-C02" width="110">
+  <img src="assets/AWS%20DOP-C01.png" alt="Logotipo de AWS DOP-C01" width="110">
 </p>
 <!-- markdownlint-enable MD033 -->
 
-## AWS Training Hub
+Bienvenido a la **Wiki Técnica** del portal formativo para las certificaciones **AWS Certified Developer - Associate (DVA-C02)** y **AWS Certified DevOps Engineer - Professional (DOP-C01)**.
 
-Material de estudio y prácticas en español para preparar las certificaciones **AWS Certified Developer - Associate (DVA-C02)** y **AWS Certified DevOps Engineer - Professional (DOP-C01)**.
+A diferencia del portal de lectura alojado en GitHub Pages, esta wiki funciona como el **manual de ingeniería y arquitectura** detrás del sitio web: cómo está orquestado el pipeline CI/CD, cómo funciona el motor estático, las optimizaciones de CSS personalizadas, los módulos JavaScript interactivos y las extensiones markdown utilizadas.
 
 ---
 
-### Selecciona el área que deseas consultar
+## Enlaces Rápidos
 
-- 🎓 **[Student Training Hub](student-guides)**
-  - Material de estudio teórico organizado por cursos y módulos.
-  - Cursos disponibles:
-    - [AWS Technical Essentials](01-0-student-inicio) (Módulo 00 y [Módulo 01: Introducción a AWS](01-1-student-introduccion-a-amazon-web-services))
+* 🌐 **Sitio Web en Producción:** [https://seguidodoblado.github.io/AWS-DVA-C02_AWS-DOP-C01/](https://seguidodoblado.github.io/AWS-DVA-C02_AWS-DOP-C01/)
+* 💻 **Repositorio de Código:** [seguidodoblado/AWS-DVA-C02_AWS-DOP-C01](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01)
+* 🚀 **Pipeline de Despliegue:** [GitHub Actions Workflow](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01/actions/workflows/deploy.yml)
 
-- 🧪 **[Labs Training Hub](labs-guides)**
-  - Prácticas adaptadas para su ejecución en entornos locales mediante **Floci** o **LocalStack**.
-  - [🛠️ Configuración inicial de emuladores locales](labs-configuracion-inicial)
-  - Laboratorios disponibles:
-    - [AWS Technical Essentials - Visión general de labs](01-0-lab-inicio)
-    - [Lab 1: Introducción a AWS Identity and Access Management](01-1-lab-introduccion-a-aws-identity-and-access-management)
+---
+
+## Estructura de la Documentación Técnica
+
+La documentación está organizada en las siguientes secciones clave:
+
+1. 🏛️ **[Arquitectura y Stack Tecnológico](01-arquitectura-y-stack)**  
+   Detalles del motor estático basado en **Python**, **MkDocs** y el tema **Material for MkDocs**, junto con el árbol de directorios del proyecto y el archivo central `mkdocs.yml`.
+
+2. 🚀 **[Despliegue y Pipeline CI/CD](02-despliegue-y-ci-cd)**  
+   Flujo automatizado con **GitHub Actions**, gestión de permisos OIDC/Pages, estrategia de concurrencia y artefactos de despliegue a GitHub Pages.
+
+3. 🧩 **[Plugins y Extensiones Markdown](03-plugins-y-extensiones-markdown)**  
+   Configuración y uso del plugin de cuestionarios interactivos (`mkdocs-quiz`), motor de búsqueda instantánea y extensiones PyMdown (`superfences`, pestañas de código, snippets y avisos admonition).
+
+4. 🎨 **[Personalizaciones de Estilos (CSS)](04-personalizaciones-css)**  
+   Diseño de `docs/stylesheets/extra.css`: encabezados temáticos para bloques de código (`bash`, `json`, `yaml`, `toml`), paletas de color para modo claro/oscuro y diseño del modal flotante.
+
+5. ⚡ **[JavaScript y Mermaid Interactivo](05-javascript-y-mermaid-interactivo)**  
+   Funcionamiento del visor dinámico `mermaid-modal.js`: integración con la navegación instantánea por eventos de MkDocs, controles de zoom, arrastre panorámico (*pan*) y accesibilidad.
+
+6. 💻 **[Guía de Entorno y Desarrollo Local](06-guia-de-desarrollo-local)**  
+   Instrucciones para clonar el repositorio, configurar el entorno virtual de Python, instalar dependencias y ejecutar el servidor de desarrollo local con recarga en caliente (*hot-reloading*).
 
 ---
 
 > [!NOTE]
-> **Acerca de este proyecto**
->
-> - Esta documentación ha sido elaborada de forma independiente por **José Antonio Seguido Doblado** como material de estudio.
-> - No constituye documentación oficial de Amazon Web Services (AWS).
+> **Separación de Contenidos**
+> 
+> * **Contenido Formativo (Estudiante & Labs):** Se mantiene íntegramente en el repositorio principal dentro del directorio `docs/` y se publica en el portal GitHub Pages.
+> * **Manual Técnico de Operación y Arquitectura:** Se centraliza en esta Wiki de GitHub para consulta de mantenedores, colaboradores y auditoría técnica.

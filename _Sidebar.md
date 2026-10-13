@@ -1,28 +1,31 @@
-# Índice
+# Wiki Técnica
 
-- [🏠 Inicio](Home)
-
----
-
-## 🎓 Guía del estudiante
-
-- [Descripción general](student-guides)
-
-### Guías: AWS Technical Essentials
-
-- [00 - Inicio del curso](01-0-student-inicio)
-- [01 - Introducción a AWS](01-1-student-introduccion-a-amazon-web-services)
-- [Glosario](01-student-glosario)
-- [Referencias](01-student-referencias)
+- [🏠 Portada Técnica](Home)
 
 ---
 
-## 🧪 Laboratorios
+### 🏗️ Arquitectura y Despliegue
 
-- [Descripción general](labs-guides)
-- [Configuración de emuladores](labs-configuracion-inicial)
+- [01. Arquitectura y Stack](01-arquitectura-y-stack)
+- [02. Despliegue y CI/CD](02-despliegue-y-ci-cd)
+- [03. Plugins y Extensiones](03-plugins-y-extensiones-markdown)
 
-### Laboratorios:AWS Technical Essentials
+---
 
-- [00 - Visión general de labs](01-0-lab-inicio)
-- [Lab 01 - Introducción a IAM](01-1-lab-introduccion-a-aws-identity-and-access-management)
+### 🎨 Frontend y Experiencia
+
+- [04. Personalizaciones CSS](04-personalizaciones-css)
+- [05. JavaScript y Mermaid](05-javascript-y-mermaid-interactivo)
+
+---
+
+### 🛠️ Mantenimiento
+
+- [06. Desarrollo Local](06-guia-de-desarrollo-local)
+
+---
+
+### 🔗 Enlaces
+
+- [🌐 Portal en GitHub Pages](https://seguidodoblado.github.io/AWS-DVA-C02_AWS-DOP-C01/)
+- [💻 Repositorio GitHub](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01)
