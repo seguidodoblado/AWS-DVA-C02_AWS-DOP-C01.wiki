@@ -47,6 +47,6 @@ La documentación está organizada en las siguientes secciones clave:
 
 > [!NOTE]
 > **Separación de Contenidos**
-> 
+>
 > * **Contenido Formativo (Estudiante & Labs):** Se mantiene íntegramente en el repositorio principal dentro del directorio `docs/` y se publica en el portal GitHub Pages.
 > * **Manual Técnico de Operación y Arquitectura:** Se centraliza en esta Wiki de GitHub para consulta de mantenedores, colaboradores y auditoría técnica.

@@ -47,6 +47,7 @@ AWS-DVA-C02_AWS-DOP-C01/
 El archivo `mkdocs.yml` actúa como el centro de mando del proyecto. A continuación se detallan sus bloques principales:
 
 ### 1. Metadatos del Sitio y Repositorio
+
 ```yaml
 site_name: AWS DVA-C02 / AWS DOP-C01
 site_description: Manual de estudio en español para las certificaciones...
@@ -57,6 +58,7 @@ repo_url: https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01
 ```
 
 ### 2. Tema Material y Funcionalidades Activas
+
 ```yaml
 theme:
   name: material
@@ -70,7 +72,9 @@ theme:
 ```
 
 ### 3. Doble Paleta de Colores (Modo Oscuro / Modo Claro)
+
 El tema soporta alternancia de color adaptativa persistente en `localStorage`:
+
 ```yaml
   palette:
     # Modo Oscuro (Predeterminado)
@@ -90,6 +94,7 @@ El tema soporta alternancia de color adaptativa persistente en `localStorage`:
 ```
 
 ### 4. Inyección de Recursos Frontend Personalizados
+
 ```yaml
 extra_css:
   - stylesheets/extra.css

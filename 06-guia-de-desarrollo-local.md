@@ -15,12 +15,14 @@ Esta guía detalla los pasos para clonar el proyecto, preparar el entorno de eje
 ## 🚀 Puesta en Marcha Paso a Paso
 
 ### 1. Clonar el Repositorio
+
 ```bash
 git clone https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01.git
 cd AWS-DVA-C02_AWS-DOP-C01
 ```
 
 ### 2. Crear y Activar el Entorno Virtual
+
 Es fundamental utilizar un entorno virtual aislado para evitar colisiones con librerías globales del sistema:
 
 === "Linux / macOS"
@@ -36,6 +38,7 @@ Es fundamental utilizar un entorno virtual aislado para evitar colisiones con li
     ```
 
 ### 3. Instalar Dependencias
+
 Instala las versiones exactas definidas en `requirements.txt`:
 
 ```bash
@@ -48,9 +51,11 @@ pip install -r requirements.txt
 ## 💻 Comandos de Trabajo
 
 ### Iniciar el Servidor de Desarrollo con Hot-Reloading
+
 ```bash
 mkdocs serve
 ```
+
 El servidor arrancará habitualmente en:  
 👉 **`http://127.0.0.1:8000/`**
 
@@ -59,16 +64,19 @@ Cualquier modificación guardada en archivos dentro de `docs/` o en `mkdocs.yml`
 > [!TIP]
 > **Modo Dirty Reload para velocidad extrema**  
 > Si estás redactando un módulo extenso o un laboratorio y quieres recargas instantáneas sin recompilar todo el árbol de navegación, ejecuta:
+>
 > ```bash
 > mkdocs serve --dirtyreload
 > ```
 
 ### Validación y Compilación Estricta de Producción
+
 Antes de hacer commit o abrir una pull request, se recomienda verificar que no existan enlaces rotos o configuraciones inválidas:
 
 ```bash
 mkdocs build --strict
 ```
+
 Si el comando finaliza sin errores, el directorio `site/` estará generado y listo para ser desplegado.
 
 ---

@@ -15,7 +15,8 @@ Una de las características visuales distintivas del portal es la identificació
 | **YAML** | `.highlight.language-yaml` | Dorado (`#cb8b27`) | `--- YAML` |
 | **TOML** | `.highlight.language-toml` | Púrpura (`#9c6ade`) | `[ ] TOML` |
 
-### Implementación Técnica (`CSS Moderno`):
+### Implementación Técnica (`CSS Moderno`)
+
 Se utilizan pseudoelementos `::before` combinados con la función `color-mix()` para adaptar dinámicamente el fondo según el modo claro u oscuro activo:
 
 ```css
@@ -48,6 +49,7 @@ Se utilizan pseudoelementos `::before` combinados con la función `color-mix()` 
 Para visualizar arquitecturas complejas a pantalla completa, el modal HTML5 (`<dialog>`) está personalizado con técnicas CSS de última generación:
 
 ### 1. Animaciones Fluidas con `@starting-style`
+
 Permite transicionar diálogos modales nativos desde su estado cerrado a abierto sin necesidad de frameworks externos de JavaScript:
 
 ```css
@@ -79,6 +81,7 @@ Permite transicionar diálogos modales nativos desde su estado cerrado a abierto
 ```
 
 ### 2. Fondo Translúcido (*Glassmorphism* & *Backdrop*)
+
 El telón de fondo desenfoca suavemente el contenido de la página para centrar la atención en el diagrama arquitectónico:
 
 ```css
@@ -89,6 +92,7 @@ El telón de fondo desenfoca suavemente el contenido de la página para centrar 
 ```
 
 ### 3. Lienzo Técnico con Retícula Radial
+
 El contenedor interior del diagrama incluye un patrón punteado que simula una mesa de diseño de arquitectura técnica:
 
 ```css
@@ -101,6 +105,7 @@ El contenedor interior del diagrama incluye un patrón punteado que simula una m
 ```
 
 ### 4. Accesibilidad y Movimiento Reducido
+
 Se respeta la preferencia de los usuarios con sensibilidad visual desactivando animaciones bruscas:
 
 ```css

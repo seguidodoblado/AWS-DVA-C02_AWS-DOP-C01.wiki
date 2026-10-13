@@ -15,9 +15,11 @@ plugins:
 ```
 
 ### 1. `mkdocs_quiz` (Cuestionarios Interactivos)
+
 Permite embeber preguntas de opción múltiple tipo test con validación instantánea y retroalimentación explicativa directa en la web.
 
-#### Sintaxis de uso:
+#### Sintaxis de uso
+
 ```html
 <quiz>
 ¿Cuál es la diferencia principal entre una Región y una Zona de Disponibilidad (AZ)?
@@ -36,6 +38,7 @@ Permite embeber preguntas de opción múltiple tipo test con validación instant
 * `*Texto en cursiva al final*`: Proporciona la justificación teórica que se revela al responder.
 
 ### 2. `search` (Buscador Instantáneo)
+
 Genera un índice invertido durante la fase de compilación que permite a los usuarios buscar términos técnicos, conceptos o comandos en todo el temario en milisegundos sin llamadas a servidor.
 
 ---
@@ -71,6 +74,7 @@ markdown_extensions:
 ## 📋 Ejemplos de Sintaxis Soportada
 
 ### Admonitions y Cajas Desplegables (`admonition` & `pymdownx.details`)
+
 Permiten destacar notas importantes, advertencias, advertencias de examen o pistas colapsables:
 
 ```markdown
@@ -85,6 +89,7 @@ Permiten destacar notas importantes, advertencias, advertencias de examen o pist
 ```
 
 ### Pestañas Agrupadas (`pymdownx.tabbed`)
+
 Ideal para alternar entre diferentes métodos (AWS CLI, SDK de Python/Boto3, Terraform, Consola):
 
 ```markdown
@@ -102,6 +107,7 @@ Ideal para alternar entre diferentes métodos (AWS CLI, SDK de Python/Boto3, Ter
 ```
 
 ### Diagramas Mermaid con Superfences (`pymdownx.superfences`)
+
 Permite definir diagramas de arquitectura sin necesidad de exportar imágenes manuales:
 
 ````markdown

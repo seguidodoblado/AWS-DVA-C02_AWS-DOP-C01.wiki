@@ -4,7 +4,7 @@
 
 ---
 
-### 🏗️ Arquitectura y Despliegue
+## 🏗️ Arquitectura y Despliegue
 
 - [01. Arquitectura y Stack](01-arquitectura-y-stack)
 - [02. Despliegue y CI/CD](02-despliegue-y-ci-cd)
@@ -12,20 +12,20 @@
 
 ---
 
-### 🎨 Frontend y Experiencia
+## 🎨 Frontend y Experiencia
 
 - [04. Personalizaciones CSS](04-personalizaciones-css)
 - [05. JavaScript y Mermaid](05-javascript-y-mermaid-interactivo)
 
 ---
 
-### 🛠️ Mantenimiento
+## 🛠️ Mantenimiento
 
 - [06. Desarrollo Local](06-guia-de-desarrollo-local)
 
 ---
 
-### 🔗 Enlaces
+## 🔗 Enlaces
 
 - [🌐 Portal en GitHub Pages](https://seguidodoblado.github.io/AWS-DVA-C02_AWS-DOP-C01/)
 - [💻 Repositorio GitHub](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01)

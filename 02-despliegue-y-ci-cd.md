@@ -94,27 +94,33 @@ jobs:
 ## 🔍 Análisis de Directivas Clave
 
 ### 1. Gestión de Permisos OIDC y Pages
+
 ```yaml
 permissions:
   contents: read
   pages: write
   id-token: write
 ```
+
 * `pages: write`: Otorga permiso al token efímero `GITHUB_TOKEN` para publicar en la infraestructura de Pages.
 * `id-token: write`: Habilita la autenticación por token OpenID Connect (OIDC) requerida por la API de despliegue de GitHub Pages.
 
 ### 2. Control de Concurrencia
+
 ```yaml
 concurrency:
   group: pages
   cancel-in-progress: true
 ```
+
 Si se realizan dos `push` consecutivos a la rama `main` en poco tiempo, el segundo despliegue cancela automáticamente la ejecución del anterior que aún esté en progreso. Esto previene condiciones de carrera (*race conditions*) y ahorra minutos de computación en los runners.
 
 ### 3. Generación y Carga del Artefacto
+
 El comando `mkdocs build` genera el sitio web estático optimizado en la carpeta `site/`. A continuación, `upload-pages-artifact@v3` empaqueta dicho directorio en un archivo `tar.gz` interno reconocido por el backend de GitHub Pages.
 
 ### 4. Despliegue con `deploy-pages@v4`
+
 El segundo trabajo (`deploy`) se ejecuta en el entorno `github-pages`, toma el artefacto generado en el job previo y actualiza los servidores perimetrales (CDN) del dominio del proyecto en segundos.
 
 ---
