@@ -4,43 +4,31 @@ El archivo [`docs/stylesheets/extra.css`](https://github.com/seguidodoblado/AWS-
 
 ---
 
-## 🎨 Encabezados Temáticos en Bloques de Código
+## 🎨 Cabeceras de bloques de código
 
-Una de las características visuales distintivas del portal es la identificación inmediata del formato del bloque de código mediante una barra superior estilizada y bordes identificativos:
+Los bloques de código muestran una cabecera similar a la de un editor con el lenguaje, un título opcional, el control para copiar y el botón para plegar o desplegar el código. Los logotipos SVG se sirven localmente desde `docs/assets/code-icons/`, y el título se obtiene del atributo `title` de PyMdown:
 
-| Lenguaje | Clase CSS | Borde Lateral | Etiqueta Superior |
-| :--- | :--- | :--- | :--- |
-| **Shell / Bash** | `.highlight.language-bash, .language-sh, .language-shell` | Naranja (Acento AWS) | `>_ Shell` |
-| **JSON** | `.highlight.language-json, .language-jsonc` | Azul (`#42a5f5`) | `{ } JSON` |
-| **YAML** | `.highlight.language-yaml` | Dorado (`#cb8b27`) | `--- YAML` |
-| **TOML** | `.highlight.language-toml` | Púrpura (`#9c6ade`) | `[ ] TOML` |
-
-### Implementación Técnica (`CSS Moderno`)
-
-Se utilizan pseudoelementos `::before` combinados con la función `color-mix()` para adaptar dinámicamente el fondo según el modo claro u oscuro activo:
-
-```css
-.md-typeset .highlight.language-bash {
-  position: relative;
-  overflow: hidden;
-  border-left: 0.35rem solid var(--md-accent-fg-color);
-  border-radius: 0.35rem;
-  background: color-mix(in srgb, var(--md-code-bg-color) 88%, var(--md-default-fg-color));
-}
-
-.md-typeset .highlight.language-bash::before {
-  display: flex;
-  min-height: 2.8rem;
-  align-items: center;
-  padding: 0 1rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  color: var(--md-default-fg-color--light);
-  content: ">_    Shell";
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
+````markdown
+```python title="API de bajo nivel: listar objetos de un bucket"
+def list_client():
+    ...
 ```
+````
+
+| Lenguaje | Borde lateral | Identificador |
+| :--- | :--- | :--- |
+| **Python** | Azul (`#3776ab`) | Logotipo Python |
+| **JSON** | Azul (`#42a5f5`) | Logotipo JSON |
+| **YAML** | Dorado (`#cb8b27`) | Logotipo YAML |
+| **TOML** | Púrpura (`#9c6ade`) | Logotipo TOML |
+| **C#** | Púrpura (`#68217a`) | Logotipo C# |
+| **Java** | Naranja (`#f89820`) | Logotipo Java |
+| **Shell / Bash** | Acento del tema | Logotipo Bash |
+| **Texto y otros** | Color neutro o acento del tema | Icono genérico, no un logotipo de lenguaje |
+
+Los logotipos proceden de [Devicon](https://github.com/devicons/devicon) y se distribuyen bajo licencia MIT, incluida en `docs/assets/code-icons/LICENSE`. Shell utiliza el logotipo Bash por ser la shell empleada en los laboratorios. Los bloques de texto y los lenguajes sin logotipo disponible muestran un icono genérico; no se presenta como marca oficial. Mermaid conserva su renderizado independiente.
+
+El diseño adaptable y los colores para los temas claro y oscuro se definen en [`docs/stylesheets/extra.css`](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01/blob/main/docs/stylesheets/extra.css). El comportamiento de las cabeceras está en [`docs/javascripts/code-blocks.js`](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01/blob/main/docs/javascripts/code-blocks.js).
 
 ---
 

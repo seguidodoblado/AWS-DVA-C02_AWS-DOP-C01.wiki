@@ -31,6 +31,16 @@ Cada vez que el usuario cambia de página o sección, la función:
 
 ---
 
+## 🧩 Cabeceras interactivas para bloques de código
+
+El archivo [`docs/javascripts/code-blocks.js`](https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01/blob/main/docs/javascripts/code-blocks.js) también se suscribe a `document$`, por lo que prepara los bloques tanto al cargar una página como al navegar con `navigation.instant`.
+
+Para cada bloque resaltado con un lenguaje, el script añade una cabecera con su nombre y, si el bloque incluye `title`, muestra ese título. El botón nativo de Material para copiar el código se integra en la cabecera y un botón adicional pliega o despliega el bloque. Los controles incluyen etiquetas accesibles.
+
+Los logotipos SVG de Python, Bash, JSON, YAML, TOML, C# y Java se sirven desde `docs/assets/code-icons/`. Proceden de Devicon y se distribuyen bajo licencia MIT, incluida junto a los recursos. Shell usa el logotipo Bash por ser la shell empleada en los laboratorios; texto sin lenguaje y otros formatos sin logo disponible muestran un icono genérico, no una marca oficial. Mermaid conserva su renderizado independiente.
+
+---
+
 ## 🔍 Funcionalidades del Visor Modal (`<dialog>`)
 
 Al hacer clic en cualquier diagrama dentro de un tema de estudio, se abre una ventana modal interactiva creada con la etiqueta HTML5 nativa `<dialog id="mermaid-modal">`.
