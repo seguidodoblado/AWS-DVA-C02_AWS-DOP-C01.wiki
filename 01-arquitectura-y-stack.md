@@ -28,9 +28,11 @@ AWS-DVA-C02_AWS-DOP-C01/
 │       └── deploy.yml              # Definición del flujo de CI/CD para GitHub Pages
 ├── docs/                           # Contenido fuente de la documentación
 │   ├── assets/                     # Imágenes, logotipos y recursos estáticos
+│   │   └── code-icons/             # Logotipos SVG (Devicon, MIT) de las cabeceras de código
 │   ├── guia-del-estudiante/        # Contenido teórico organizado por certificaciones y cursos
 │   ├── laboratorios/               # Guías prácticas paso a paso (Floci / LocalStack)
 │   ├── javascripts/
+│   │   ├── code-blocks.js          # Cabeceras de bloques de código (lenguaje, título, plegado)
 │   │   └── mermaid-modal.js        # Script propio para visor modal y zoom de diagramas
 │   ├── stylesheets/
 │   │   └── extra.css               # Estilos CSS personalizados (bloques de código, modal)
@@ -62,6 +64,9 @@ repo_url: https://github.com/seguidodoblado/AWS-DVA-C02_AWS-DOP-C01
 ```yaml
 theme:
   name: material
+  font:
+    text: Ubuntu Sans
+    code: Ubuntu Sans Mono
   logo: assets/logo.png
   favicon: assets/favicon.png
   features:
@@ -102,6 +107,7 @@ extra_css:
 extra_javascript:
   - https://unpkg.com/mermaid@11/dist/mermaid.min.js
   - javascripts/mermaid-modal.js
+  - javascripts/code-blocks.js
 ```
 
 ---
